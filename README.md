@@ -1,19 +1,22 @@
 # tiny-checkers-01-run-20261201 — entry v3r2
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/JUYIKEJI/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/JUYIKEJI/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 8x8 English draughts engine in a single Python file (at most 4096 bytes,
 standard library only). Written from scratch for the make.fun checkers
 bounty; every line is authored here.
 
 - Negamax + alpha-beta with PVS, a transposition table, killer moves and
-  iterative deepening on a fixed node budget: 20k nodes with 20+ pieces,
-  30k with 12-19, 40k with fewer than 12. Capture-only quiescence, so a
-  leaf never stands on a forced capture.
+iterative deepening on a fixed node budget: 20k nodes with 20+ pieces,
+30k with 12-19, 40k with fewer than 12. Capture-only quiescence, so a
+leaf never stands on a forced capture.
 - Evaluation: man 100, king 150, plus piece-square terms (men score for
-  advancing and for holding the back rank; kings score for the centre).
+advancing and for holding the back rank; kings score for the centre).
 - Deterministic: fixed node counts, no clock, no randomness, so a replay
-  plays the same moves.
+plays the same moves.
 - Talks to the env at MAKEFUN_ENV_URL: POST /game, /move. A move is the
-  squares its piece stands on, run together (c3d4, a3c5e7).
+squares its piece stands on, run together (c3d4, a3c5e7).
 
 ## Local grade
 
